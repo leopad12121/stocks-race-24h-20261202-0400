@@ -85,7 +85,7 @@ executions produce byte-identical action logs.
 Local validation (kit grade-local, --driver process)
 ----------------------------------------------------
 - Dev window (1,440 bars x 4 assets): net PnL +$5.95 after every fee,
-  27 trades, max drawdown 1.37% (buy-and-hold on the same window:
+  27 trades, max drawdown 1.41% (buy-and-hold on the same window:
   +$1.96, 4 trades).
 - Two grade-local runs give identical action logs (deterministic).
 
